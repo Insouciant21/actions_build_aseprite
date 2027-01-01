@@ -7,7 +7,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v7
       - name: Import GPG
         uses: crazy-max/ghaction-import-gpg@v1.4.1
         with:

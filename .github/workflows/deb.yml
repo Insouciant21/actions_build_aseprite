@@ -6,7 +6,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2.1.0
+      - uses: actions/checkout@v7
       - name: Get versions
         run: |
           cat deb-frame/DEBIAN/control | grep Version | cut -d " " -f 2 > original.txt
